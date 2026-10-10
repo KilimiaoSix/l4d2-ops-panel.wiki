@@ -1,39 +1,25 @@
-# L4D2 Ops Panel Wiki
+# 安全屋说明书
 
-L4D2 Ops Panel 是《求生之路 2》专用服务器的中文 Web 运维面板。安装后，用浏览器完成开服、地图和插件管理、游戏设置及日常维护。
+欢迎，服主！(｡･ω･｡)ﾉ
 
-**第一次使用，先读 [快速开始](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Quick-Start)。** 已经有 LinuxGSM 服务器，则从 [安装指南](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Installation#接入已有-linuxgsm-服务器) 开始。
+这个面板帮你在网页里开服、装图、改设置。先把安全屋搭起来，团灭的事等会儿再说。
 
-## 文档目录
+**第一次用？从 [新手开服](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Quick-Start) 开始。** 已经有游戏服，去看 [安装补充](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Installation#接入已有-linuxgsm-服务器)。
 
-| 文档 | 适合什么时候看 |
-| --- | --- |
-| [快速开始](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Quick-Start) | 想从零装好面板并进入游戏 |
-| [安装指南](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Installation) | 接入已有服务器，或需要处理下载和部署方式 |
-| [配置说明](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Configuration) | 需要修改路径、端口、RCON 或其他面板设置 |
-| [使用指南](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Usage) | 已装好，想学地图、插件、玩家及游戏管理 |
-| [维护与升级](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Maintenance) | 需要更新、备份或恢复 |
-| [故障排查](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Troubleshooting) | 面板打不开、游戏离线或朋友进不来 |
-| [开发与贡献](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Development) | 想改代码、跑测试或维护这些文档 |
+## 按需翻页
 
-## 先分清三个东西
+- [新手开服](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Quick-Start)：照着装好，再拉朋友进来。
+- [安装补充](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Installation)：已有游戏服，或者下载卡住了。
+- [日常使用](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Usage)：装地图、改玩法、管理玩家。
+- [改设置](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Configuration)：账号、密码和面板设置。
+- [更新与备份](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Maintenance)：给面板升级，给存档留条后路。
+- [常见问题](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Troubleshooting)：网页打不开、队友进不来。
+- [开发与贡献](https://github.com/KilimiaoSix/l4d2-ops-panel/wiki/Development)：想修 bug 或加点新花样。
 
-- **面板**：在浏览器里打开的管理网页，默认使用 TCP 8443。
-- **游戏服**：玩家实际连接的 L4D2 服务，默认使用 UDP 27015。
-- **插件**：给游戏服添加白名单、多人、积分等能力；相关功能只有安装并正确加载后才可使用。
+## 两句提醒
 
-面板安装成功后，还要在“开服向导”中安装游戏。能打开网页，也不代表公网游戏端口已经通了。
+网页装好后，还要在“开服向导”里安装游戏。能打开网页，也不代表队友已经能连进来。
 
-## 版本说明
+教程使用 [v2.1.0 正式版](https://github.com/KilimiaoSix/l4d2-ops-panel/releases/tag/v2.1.0)。按钮和功能以你安装的版本为准；4–12 人可以配置，但满员真人测试还没全部补齐，记得叫朋友实际试一下。
 
-快速安装文档使用固定的 [v2.1.0 正式发布包](https://github.com/KilimiaoSix/l4d2-ops-panel/releases/tag/v2.1.0)。配置与使用文档覆盖当前仓库的功能，具体页面以实际安装版本和加载的插件为准；新功能需要更新到包含它们的版本。
-
-4–12 人合作容量可配置，服务端参数检查已完成；第五名真人玩家及 8 / 12 人满员游玩验收仍待补充。已有验收记录保存在仓库文档中，不能用容量显示替代真人进服验证。
-
-## 项目链接
-
-- [源码仓库与 README](https://github.com/KilimiaoSix/l4d2-ops-panel)
-- [正式版本下载](https://github.com/KilimiaoSix/l4d2-ops-panel/releases/latest)
-- [反馈问题](https://github.com/KilimiaoSix/l4d2-ops-panel/issues)
-- [详细开发文档](https://github.com/KilimiaoSix/l4d2-ops-panel/blob/main/docs/development.md)
-- [发布签名说明](https://github.com/KilimiaoSix/l4d2-ops-panel/blob/main/docs/release-signing.md)
+[项目仓库](https://github.com/KilimiaoSix/l4d2-ops-panel) · [下载版本](https://github.com/KilimiaoSix/l4d2-ops-panel/releases/latest) · [反馈问题](https://github.com/KilimiaoSix/l4d2-ops-panel/issues)
